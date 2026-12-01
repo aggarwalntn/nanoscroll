@@ -1,8 +1,23 @@
 <img src="logo.svg" width="72" alt="NanoScroll logo" />
 
-# NanoScroll Support
+# NanoScroll
 
-AI news in 3 key points. Questions, bugs or feature ideas are welcome.
+**AI news, 3 key points at a time.** NanoScroll turns the day's AI news into stories you can read in seconds: a headline, 3 key points and a link to the full article.
+
+![NanoScroll](banner.jpg)
+
+- **Today's Top 10**, ranked by how many outlets cover each story and how fresh it is
+- **Swipe** left to read the article, right for the Top 10
+- **17 languages** for headlines and key points
+- **Coffee scroll** at 6:30 AM and **Snack-roll** at 4 PM: daily briefs at times you choose
+- **Trusted sources**, plus your own feeds and topics
+- **Private by design:** no account, no tracking, key points written on your iPhone
+
+Coming soon to the App Store for iPhone.
+
+# Support
+
+Questions, bugs or feature ideas are welcome.
 
 ## Contact
 
